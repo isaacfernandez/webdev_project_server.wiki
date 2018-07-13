@@ -11,7 +11,6 @@ A website to serve as a jumping off point for users to explore what their next d
 ### Data source(s): 
 SWILL, Drizzly have experimental APIs. Alternately, can scrape searches through various market websites (e.g, ABC stores) to estimate liquour prices. In the case of Swill or Drizly, this would also allow us to integrate buying capabilities through their APIs. Wikipedia can be used for background information to be displayed alongside major categories (vodka v. whiskey v. rum) to provide a non-commercial source for background information.
 
-
 ## Idea 2: 
 ### Problem Statement:
 News consumption has become complicated, with the social aspects of sites like facebook or reddit hampering the effectiveness of news spreading. The comments and discussions are not necessarily a good use of time or resources.
