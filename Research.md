@@ -22,12 +22,12 @@ A website that allows users to subscribe to news feeds, allowing them to stay up
 The main source of data to provide this service and related information will be the NewsBlur API. There are other competitive feeds, and APIs for the NY Times, Reddit, and others, which could also be used to add more variety to the site.
 
 
-## Idea 3: 
+## Idea 3: Productivity Tool Connector
 ### Problem Statement:
-
+Managing productivity systems is difficult. Standard productivity tools include email, a calendar, and a task management system. While someone may use many more, these three are often considered a baseline requirement in corporate environments. Use of these systems together often means manually moving information between them. For example, scheduling tasks and a subsequent follow-up meeting on the calendar after receiving a request in an email.
 ### Target Audience:
-
+The intended user is individuals who struggle to effectively manage productivity systems. This may look like using unnecessary time on this management, making mistakes, or failing to follow through on plans. The user is familiar with the use of software tools, likely is a working professional, and relies on communication and collaboration with others to complete their job. This person, or the company who employs a group of these people, would also be the customer.
 ### Solution Proposal:
-
+A web-based application to retrieve information from these three productivity tools, display it all in one dashboard, and provide intuitive functionality to connect the services. The utility of the three tools individually will be preserved and effectively presented, while enhancing the experience through additional features. For example, adding functionality to automatically create a calendar event with the content, recipients, and subject of an email.
 ### Data source(s):
-
+Google Gmail API, Google Calendar API, Google Tasks API. These three pieces of software all provide API access to retrieve and store information. Implementing the project using these three pieces of software will be a valuable test in the utility and workflow of the solution. Should this prove successful, compatibility with different pieces of software can be explored.
