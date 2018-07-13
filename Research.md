@@ -11,14 +11,16 @@ A website to serve as a jumping off point for users to explore what their next d
 ### Data source(s): 
 SWILL, Drizzly have experimental APIs. Alternately, can scrape searches through various market websites (e.g, ABC stores) to estimate liquour prices. In the case of Swill or Drizly, this would also allow us to integrate buying capabilities through their APIs. Wikipedia can be used for background information to be displayed alongside major categories (vodka v. whiskey v. rum) to provide a non-commercial source for background information.
 
+
 ## Idea 2: 
 ### Problem Statement:
-
+News consumption has become complicated, with the social aspects of sites like facebook or reddit hampering the effectiveness of news spreading. The comments and discussions are not necessarily a good use of time or resources.
 ### Target Audience:
-
+The target audience is anyone interested in staying in touch with news as well as what information others are consuming, without the extra comments.
 ### Solution Proposal:
-
+A website that allows users to subscribe to news feeds, allowing them to stay up to date on trends and recent news. Users can create their own feeds (and be creators), subscribe to others' activity (and be followers), and subscribe to feeds (and be consumers).
 ### Data source(s):
+The main source of data to provide this service and related information will be the NewsBlur API. There are other competitive feeds, and APIs for the NY Times, Reddit, and others, which could also be used to add more variety to the site.
 
 
 ## Idea 3: 
