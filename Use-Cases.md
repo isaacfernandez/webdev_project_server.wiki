@@ -9,3 +9,26 @@ After searching for either users or feeds as previously described, a user may cl
 
 ## Use Case 4
 User profile pages show their number of followers and their posts in all feeds. Users are able to see those they follow on the home page, listed under the "Followed Users" section.
+
+## USE CASE 5:
+ * the user can navigate to the Home page via the link at the top of the page, and observe the list of posts and the posting users to the right; these users are users that the currently logged in user has followed.
+ * the user can navigate to the Profile page via the link at the top of the page, and observer the list of follow relationships between themselves and other users
+ * the user has relationships built between a followed feed and themselves, but this has not been communicated anywhere within the front end.
+
+## USE CASE 6:
+ * the user can, for example, login, navigate to the Home page via the Home link at the top of the page, and follow a particular feed by selecting "Follow" on the same row as the desired feed's name is displayed.
+
+## USE CASE 7: User related to a domain object
+ * the user can, for example, login, navigate to the Home page via the Home link at the top of the page, and create a post by entering the title and URL and then clicking the Create button, linking creating a post and linking it to a feed.
+
+## USE CASE 8: Admin creates a user
+ * said admin could have created users within the admin page, but this was forgotten and it is too late. The admin can "register" as a new user and then log back into their account, where it is possible to now update the user.
+
+## USE CASE 9: Admin lists all users
+ * said admin can navigate to the "Users" page by clicking the link of the same name at the top of the page, where the page will then display all users.
+
+## USE CASE 10: Admin updates a user
+ * said admin can navigate to the admin page by clicking the button that only appears from admins, and "Admin" link at the top. From there, the admin can select an user role from the light blue dropdown to update a user's role.
+
+## USE CASE 11: Admin removes a user
+ * said admin can navigate to the admin page by clicking the button that only appears for admins, and "Admin" link at the top. From there, the admin can click the "Delete" button on the same row as the offending user.
