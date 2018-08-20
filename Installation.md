@@ -8,9 +8,7 @@ Installation + Config
 
  * start mongodb and the node server
 
- * replicate data for local mongodb server using: ```
-mongorestore -h hostname -d database-name -u username -p password heroku_backup
-```
+ * replicate data for local mongodb server using: ```mongorestore -h hostname -d database-name -u username -p password heroku_backup```
  * navigate to http://localhost:4200
 
 
