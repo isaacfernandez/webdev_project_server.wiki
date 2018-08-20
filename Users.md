@@ -22,7 +22,7 @@ Charlie is a user with a proclivity for searching things. By clicking on the Hom
 ## Dan
 ### Description
 
-Dan is a user with a proclivity for following things. By clicking on the Home page, he will be presented with the feeds and the option to follow each individual one on the left hand side of the screen (assuming a medium-sized device). On the right-hand side of the screen, Dan is presented with the users he is following and links to their individual pages. Dan can follow users in the first place by clicking on the link at the top to the Users tab, and following an individual user from there.
+Dan is a user with a proclivity for following things. By clicking on the Home page, he will be presented with the feeds and the option to follow each individual one on the left hand side of the screen (assuming a medium-sized device). On the right-hand side of the screen, Dan is presented with the users he is following and links to their individual pages, as well as their most recent post, if one exists. Dan can follow users in the first place by clicking on the link at the top to the Users tab, and following an individual user from there.
 
 
 ## Admin
