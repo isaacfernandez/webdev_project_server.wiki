@@ -4,7 +4,7 @@ Installation + Config
 
  * edit the server.js file within the server project to accept localhost for CORS
 
- * start the angular server (```ng server```) from within the client repo
+ * start the angular server (```ng serve```) from within the client repo
 
  * start mongodb and the node server
 
