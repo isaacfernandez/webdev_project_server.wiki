@@ -22,13 +22,13 @@ User profile pages show their number of followers and their posts in all feeds. 
  * the user can, for example, login, navigate to the Home page via the Home link at the top of the page, and create a post by entering the title and URL and then clicking the Create button, linking creating a post and linking it to a feed.
 
 ## USE CASE 8: Admin creates a user
- * said admin could have created users within the admin page, but this was forgotten and it is too late. The admin can "register" as a new user and then log back into their account, where it is possible to now update the user.
+ * said admin can create users within the admin page, by entering at least the username and password fields in the top row of the table and clicking "Create User"
 
 ## USE CASE 9: Admin lists all users
- * said admin can navigate to the "Users" page by clicking the link of the same name at the top of the page, where the page will then display all users.
+ * said admin can navigate to the "Users" page by clicking the link of the same name at the top of the page, where the page will then display all users in a table.
 
 ## USE CASE 10: Admin updates a user
- * said admin can navigate to the admin page by clicking the button that only appears from admins, and "Admin" link at the top. From there, the admin can select an user role from the light blue dropdown to update a user's role.
+ * said admin can navigate to the admin page by clicking the button that only appears from admins, and "Admin" link at the top. From there, the admin can select a user role from the light blue dropdown to update a user's role, or use any of the other input fields to change that row's user's information.
 
 ## USE CASE 11: Admin removes a user
  * said admin can navigate to the admin page by clicking the button that only appears for admins, and "Admin" link at the top. From there, the admin can click the "Delete" button on the same row as the offending user.
